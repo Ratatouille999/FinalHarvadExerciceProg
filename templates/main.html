@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Débaras - Second Hand Fashion</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5dc; /* beige */
+            color: #8b4513; /* brown */
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8b4513; /* brown */
+            color: #f5f5dc; /* beige */
+            text-align: center;
+            padding: 50px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .wave-letter {
+            display: inline-block;
+            animation: wave 1s ease-in-out infinite;
+        }
+        header h1:hover .wave-letter:nth-child(1) { animation-delay: 0s; }
+        header h1:hover .wave-letter:nth-child(2) { animation-delay: 0.1s; }
+        header h1:hover .wave-letter:nth-child(3) { animation-delay: 0.2s; }
+        header h1:hover .wave-letter:nth-child(4) { animation-delay: 0.3s; }
+        header h1:hover .wave-letter:nth-child(5) { animation-delay: 0.4s; }
+        header h1:hover .wave-letter:nth-child(6) { animation-delay: 0.5s; }
+        header h1:hover .wave-letter:nth-child(7) { animation-delay: 0.6s; }
+        @keyframes wave {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0 0 0;
+        }
+        section {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 40px;
+            background-color: #fff8dc; /* light beige */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 2px solid #daa520; /* golden brown */
+        }
+        section h2 {
+            color: #8b4513;
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        section p {
+            font-size: 1.1em;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        section img {
+            display: block;
+            margin: 20px auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        footer {
+            background-color: #8b4513;
+            color: #f5f5dc;
+            text-align: center;
+            padding: 20px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span class="wave-letter">D</span><span class="wave-letter">é</span><span class="wave-letter">b</span><span class="wave-letter">a</span><span class="wave-letter">r</span><span class="wave-letter">a</span><span class="wave-letter">s</span></h1>
+        <p>Your premier destination for unique second-hand fashion</p>
+    </header>
+
+    <section id="about">
+        <h2>Who We Are</h2>
+        <p>Débaras is a cozy second-hand clothing boutique specializing in vintage and pre-loved fashion. We curate a collection of timeless pieces that tell stories, offering affordable style while promoting sustainable fashion practices. Our store is a haven for fashion enthusiasts seeking unique finds that stand out from the crowd.</p>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Vintage clothes rack">
+    </section>
+
+    <section id="mission">
+        <h2>Our Mission</h2>
+        <p>At Débaras, our mission is to revolutionize the way people think about fashion by embracing sustainability. We aim to reduce textile waste, extend the life of clothing, and make high-quality fashion accessible to everyone. Through our carefully selected pieces, we encourage conscious consumption and celebrate the beauty of second-hand style.</p>
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sustainable fashion">
+    </section>
+
+    <section id="team">
+        <h2>Our Team</h2>
+        <p>Our passionate team of fashion curators and sustainability advocates work tirelessly to bring you the best second-hand finds. With years of experience in the fashion industry, they know how to spot quality and style. Meet the faces behind Débaras who are dedicated to making your shopping experience unforgettable.</p>
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fashion team">
+    </section>
+
+    <section id="address">
+        <h2>Visit Us</h2>
+        <p>Come experience Débaras in person! Our boutique is located in the heart of the city, making it easy to drop by for your next fashion discovery.</p>
+        <p><strong>Address:</strong> 123 Rue de la Mode, Paris, France 75001</p>
+        <p><strong>Hours:</strong> Monday to Saturday, 10 AM - 7 PM</p>
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Store front">
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Débaras. All rights reserved. Sustainable fashion for a better tomorrow.</p>
+    </footer>
+</body>
+</html>
